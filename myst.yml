@@ -50,7 +50,7 @@ project:
       children:
         - file: notebooks/projects/project_1.ipynb
         - file: notebooks/projects/project_2.ipynb
-        # - file: notebooks/projects/project_3.ipynb
+        - file: notebooks/projects/project_3.ipynb
         # - file: notebooks/projects/project_final.ipynb
 
 site:

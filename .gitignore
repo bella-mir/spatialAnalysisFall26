@@ -39,11 +39,9 @@ notebooks/module_6/index.html
 notebooks/module_5/
 notebooks/module_6/
 notebooks/module_extra/
-notebooks/projects/project_3.ipynb
 notebooks/projects/project_final.ipynb
 notebooks/data/cafes_leninsky.gpkg
 notebooks/data/spb_vas/
-notebooks/data/cholera/
 
 # Сценарии занятий (только для преподавателя)
 teaching/
@@ -52,3 +50,6 @@ teaching/
 notebooks/projects/project_2_data.ipynb
 notebooks/data/bdmo_demography.csv
 notebooks/data/bdmo_demography_fields.csv
+
+# Черновики (не публикуются)
+notebooks/drafts/
