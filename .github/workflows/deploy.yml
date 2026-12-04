@@ -78,6 +78,10 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: './_build/html'
+          # Своё имя для каждой попытки: иначе после Re-run в запуске два архива github-pages
+          name: github-pages-${{ github.run_attempt }}
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
